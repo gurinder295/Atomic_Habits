@@ -1,7 +1,36 @@
 
 /* ATOMIC HABITS
 -------------------------------------------------- */
+/* Custom Web Fonts
+-------------------------------------------------- */
 
+@font-face {
+    font-family: "Inter";
+    src: url("../fonts/Inter-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("../fonts/Inter-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Playfair Display";
+    src: url("../fonts/PlayfairDisplay-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Playfair Display";
+    src: url("../fonts/PlayfairDisplay-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-display: swap;
+}
 /* Colour palette */
 
 :root {
@@ -22,12 +51,13 @@ html {
 body {
     background-color: var(--cream);
     color: var(--dark);
-    font-family: Arial, sans-serif;
+    font-family: "Inter", Arial, sans-serif;
     line-height: 1.7;
 }
 
-h1, h2, h3 {
-    font-family: Georgia, serif;
+h1, h2, h3, h4 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 700;
 }
 
 section {
