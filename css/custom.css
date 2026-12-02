@@ -237,3 +237,519 @@ footer p {
         transition: none !important;
     }
 }
+/* Four laws carousel
+-------------------------------------------------- */
+
+#laws {
+    background-color: var(--white);
+}
+
+#laws header {
+    background: transparent;
+    border: none;
+}
+
+#laws h2,
+#chapters h2 {
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    margin-bottom: 25px;
+}
+
+#habitCarousel {
+    background-color: var(--dark);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.law-content {
+    position: relative;
+    min-height: 420px;
+    padding: 65px 15%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+    overflow: hidden;
+}
+
+/* Decorative background number */
+
+.law-number {
+    position: absolute;
+    top: -55px;
+    right: 20px;
+    font-family: "Playfair Display", serif;
+    font-size: 18rem;
+    line-height: 1.2;
+    color: #ffffff08;
+    pointer-events: none;
+}
+
+.law-content > :not(.law-number) {
+    position: relative;
+}
+
+.law-content .eyebrow {
+    color: var(--gold);
+}
+
+.law-content h3 {
+    font-size: clamp(2rem, 5vw, 4rem);
+    margin-bottom: 25px;
+}
+
+.law-content p:not(.eyebrow) {
+    max-width: 600px;
+    font-size: 1.15rem;
+}
+
+.law-content small {
+    color: #d8c7a1;
+    font-style: italic;
+    max-width: 500px;
+}
+
+/* Custom carousel indicators */
+
+#habitCarousel .carousel-indicators button {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--gold);
+}
+
+#habitCarousel .carousel-control-prev,
+#habitCarousel .carousel-control-next {
+    width: 10%;
+}
+
+/* Book contents accordion
+-------------------------------------------------- */
+
+#chapters {
+    background-color: var(--cream);
+}
+
+#chapters article p:not(.eyebrow) {
+    color: #555;
+}
+
+#chapters article .btn {
+    margin-top: 15px;
+}
+
+#bookContents {
+    --bs-accordion-bg: var(--white);
+    --bs-accordion-color: var(--dark);
+    --bs-accordion-border-color: #ded6c5;
+    --bs-accordion-btn-color: var(--dark);
+    --bs-accordion-active-bg: var(--dark);
+    --bs-accordion-active-color: var(--white);
+    --bs-accordion-btn-focus-box-shadow:
+        0 0 0 3px #b49a6140;
+}
+
+#bookContents .accordion-item {
+    margin-bottom: 12px;
+    border: 1px solid #ded6c5;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+#bookContents .accordion-button {
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 22px;
+}
+
+#bookContents .accordion-button:not(.collapsed)::after {
+    filter: brightness(0) invert(1);
+}
+
+#bookContents .accordion-body {
+    padding: 25px;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Responsive carousel and accordion
+-------------------------------------------------- */
+
+@media (max-width: 767px) {
+
+    .law-content {
+        min-height: 420px;
+        padding: 45px 13%;
+    }
+
+    .law-number {
+        font-size: 12rem;
+    }
+
+    .law-content p:not(.eyebrow) {
+        font-size: 1rem;
+    }
+
+    #chapters article {
+        text-align: center;
+    }
+
+    #bookContents .accordion-button {
+        font-size: 0.9rem;
+        padding: 18px;
+    }
+}
+
+/* Book reviews
+-------------------------------------------------- */
+
+#reviews {
+    background-color: var(--white);
+}
+
+#reviews header,
+#details header {
+    background: transparent;
+    border: none;
+}
+
+#reviews h2,
+#details h2 {
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    margin-bottom: 20px;
+}
+
+.review-card {
+    background-color: var(--cream);
+    border: 1px solid #e0d7c5;
+    border-top: 4px solid var(--gold);
+    border-radius: 5px;
+    padding: 35px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px #00000012;
+}
+
+.quote-mark {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 5rem;
+    color: var(--gold);
+    line-height: 0.8;
+    margin-bottom: 20px;
+}
+
+.review-card blockquote {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    flex-grow: 1;
+}
+
+.review-card figcaption {
+    border-top: 1px solid #d8ceba;
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+.review-card strong {
+    display: block;
+    font-size: 1rem;
+    color: var(--dark);
+}
+
+.review-card cite {
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 5px;
+    color: var(--bronze);
+}
+
+#reviews a {
+    color: var(--bronze);
+    text-underline-offset: 4px;
+}
+
+/* Publisher and book information
+-------------------------------------------------- */
+
+#details {
+    background-color: #ebe4d5;
+}
+
+#details figure img {
+    max-width: 260px;
+    border-radius: 4px;
+    box-shadow: 15px 20px 30px #00000025;
+}
+
+/* Bootstrap tab customization */
+
+#bookTabs {
+    border-bottom: 2px solid var(--gold);
+}
+
+#bookTabs .nav-link {
+    color: var(--bronze);
+    font-weight: 600;
+    margin: 0;
+    padding: 15px 22px;
+    border: none;
+    border-radius: 4px 4px 0 0;
+}
+
+#bookTabs .nav-link:hover {
+    background-color: #ddd2bb;
+    color: var(--dark);
+}
+
+#bookTabs .nav-link.active {
+    background-color: var(--dark);
+    color: var(--white);
+}
+
+#bookTabContent {
+    background-color: var(--white);
+    padding: 35px;
+    min-height: 420px;
+    border-radius: 0 0 5px 5px;
+}
+
+#bookTabContent h3 {
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+}
+
+/* Description list layout */
+
+.book-specifications {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 12px 20px;
+}
+
+.book-specifications dt {
+    font-weight: 600;
+}
+
+.book-specifications dd {
+    color: #555;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+#bookTabContent address {
+    border-left: 3px solid var(--gold);
+    padding-left: 20px;
+    line-height: 1.9;
+}
+
+#formats dt {
+    color: var(--bronze);
+    margin-bottom: 5px;
+}
+
+#formats dd {
+    margin-bottom: 20px;
+}
+
+/* Responsive reviews and tabs
+-------------------------------------------------- */
+
+@media (max-width: 767px) {
+
+    .review-card {
+        padding: 25px;
+    }
+
+    #bookTabContent {
+        padding: 25px;
+        min-height: auto;
+    }
+
+    #bookTabs .nav-link {
+        padding: 12px;
+        font-size: 0.85rem;
+    }
+
+    .book-specifications {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .book-specifications dd {
+        margin-bottom: 12px;
+    }
+
+    #details figure img {
+        max-width: 200px;
+    }
+}
+
+/* Purchase section
+-------------------------------------------------- */
+
+#purchase {
+    background-color: var(--dark);
+    color: var(--white);
+}
+
+#purchase .eyebrow {
+    color: var(--gold);
+}
+
+#purchase h2 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 25px;
+}
+
+#purchase article .lead {
+    color: var(--gold);
+}
+
+#purchase figure img {
+    max-width: 160px;
+    border-radius: 4px;
+    margin-top: 20px;
+    box-shadow: 10px 15px 25px #00000050;
+}
+
+/* Purchase benefits */
+
+.purchase-benefits {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+}
+
+.purchase-benefits li {
+    margin-bottom: 12px;
+}
+
+.purchase-benefits li::before {
+    content: "\2713";
+    color: var(--gold);
+    font-weight: 600;
+    margin-right: 12px;
+}
+
+/* Purchase form
+-------------------------------------------------- */
+
+#purchaseForm {
+    background-color: var(--cream);
+    color: var(--dark);
+    padding: 40px;
+    border-radius: 6px;
+    box-shadow: 0 20px 40px #00000030;
+}
+
+#purchaseForm h3 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+#purchaseForm label {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+#purchaseForm .form-control,
+#purchaseForm .form-select {
+    padding: 13px;
+    border: 1px solid #d8ceba;
+    border-radius: 4px;
+}
+
+#purchaseForm .form-control:focus,
+#purchaseForm .form-select:focus {
+    border-color: var(--bronze);
+    box-shadow: 0 0 0 3px #b49a6130;
+}
+
+#purchaseForm small {
+    color: #666;
+}
+
+/* Order total */
+
+.order-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-top: 1px solid #d8ceba;
+    padding-top: 20px;
+}
+
+.order-total output {
+    color: var(--bronze);
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+/* Modal and toast
+-------------------------------------------------- */
+
+#orderModal .modal-content {
+    background-color: var(--cream);
+    border: none;
+    border-top: 5px solid var(--gold);
+    border-radius: 5px;
+}
+
+#orderModal .modal-header,
+#orderModal .modal-footer {
+    border-color: #d8ceba;
+    padding: 20px;
+}
+
+#orderModal .modal-body {
+    padding: 25px;
+}
+
+#orderToast {
+    background-color: var(--cream);
+    color: var(--dark);
+    border-left: 5px solid var(--gold);
+}
+
+#orderToast .toast-header {
+    background-color: var(--dark);
+    color: var(--gold);
+}
+
+#orderToast .btn-close {
+    filter: invert(1);
+}
+
+/* Responsive purchase section
+-------------------------------------------------- */
+
+@media (max-width: 767px) {
+
+    #purchase article {
+        text-align: center;
+    }
+
+    .purchase-benefits {
+        text-align: left;
+    }
+
+    #purchaseForm {
+        padding: 25px;
+    }
+
+    .order-total output {
+        font-size: 1.3rem;
+    }
+}
