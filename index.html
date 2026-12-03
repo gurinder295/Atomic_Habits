@@ -826,6 +826,156 @@
 </section>
 
 
+<!-- Interactive habit tools -->
+<section id="habitTools">
+    <div class="container">
+
+        <header class="text-center mb-5">
+            <p class="eyebrow">PUT KNOWLEDGE INTO ACTION</p>
+            <h2>Small steps. Big progress.</h2>
+            <p>Experience the power of consistent daily habits.</p>
+        </header>
+
+        <div class="row g-4">
+
+            <!-- Improvement calculator -->
+            <div class="col-12 col-lg-6">
+                <article class="tool-card h-100">
+
+                    <p class="eyebrow">01 — THE POWER OF COMPOUNDING</p>
+
+                    <h3>1% Better Every Day</h3>
+
+                    <p>
+                        Explore how a theoretical daily improvement
+                        of 1% compounds over time.
+                    </p>
+
+                    <div class="improvement-result">
+                        <output id="improvementValue"
+                            aria-live="polite">37.78×</output>
+
+                        <p>Improvement multiplier</p>
+                    </div>
+
+                    <label for="habitDays" class="form-label">
+                        Number of days:
+                        <output id="dayValue">365</output>
+                    </label>
+
+                    <input type="range"
+                        class="form-range"
+                        id="habitDays"
+                        min="1"
+                        max="365"
+                        value="365">
+
+                    <div class="d-flex justify-content-between">
+                        <small>Day 1</small>
+                        <small>Day 365</small>
+                    </div>
+
+                    <div class="progress mt-4"
+                        id="improvementProgress"
+                        role="progressbar"
+                        aria-label="Selected days"
+                        aria-valuenow="365"
+                        aria-valuemin="1"
+                        aria-valuemax="365">
+
+                        <div class="progress-bar"
+                            id="improvementBar"></div>
+                    </div>
+
+                    <small class="d-block mt-3">
+                        This calculator illustrates mathematical
+                        compounding, not guaranteed personal growth.
+                    </small>
+
+                </article>
+            </div>
+
+            <!-- Seven-day habit tracker -->
+            <div class="col-12 col-lg-6">
+                <article class="tool-card h-100">
+
+                    <p class="eyebrow">02 — BUILD CONSISTENCY</p>
+
+                    <h3>Your Seven-Day Challenge</h3>
+
+                    <p>
+                        Choose one small habit and track your
+                        progress throughout the week.
+                    </p>
+
+                    <label for="habitName" class="form-label">
+                        My daily habit
+                    </label>
+
+                    <input type="text"
+                        id="habitName"
+                        class="form-control"
+                        maxlength="60"
+                        placeholder="Example: Read 10 pages">
+
+                    <div class="habit-week">
+
+                        <button type="button" data-day="0"
+                            aria-pressed="false">M</button>
+
+                        <button type="button" data-day="1"
+                            aria-pressed="false">T</button>
+
+                        <button type="button" data-day="2"
+                            aria-pressed="false">W</button>
+
+                        <button type="button" data-day="3"
+                            aria-pressed="false">T</button>
+
+                        <button type="button" data-day="4"
+                            aria-pressed="false">F</button>
+
+                        <button type="button" data-day="5"
+                            aria-pressed="false">S</button>
+
+                        <button type="button" data-day="6"
+                            aria-pressed="false">S</button>
+
+                    </div>
+
+                    <p id="habitStatus" aria-live="polite">
+                        0 of 7 days completed
+                    </p>
+
+                    <div class="progress"
+                        id="trackerProgress"
+                        role="progressbar"
+                        aria-label="Weekly habit progress"
+                        aria-valuenow="0"
+                        aria-valuemin="0"
+                        aria-valuemax="7">
+
+                        <div class="progress-bar"
+                            id="habitProgress"></div>
+                    </div>
+
+                    <button type="button"
+                        id="resetHabit"
+                        class="btn btn-outline-dark mt-4">
+                        Reset Challenge
+                    </button>
+
+                    <small class="d-block mt-3">
+                        Your progress is saved locally in your browser.
+                    </small>
+
+                </article>
+            </div>
+
+        </div>
+    </div>
+</section>
+
 <!-- Purchase section -->
 <section id="purchase">
     <div class="container">
@@ -1068,6 +1218,14 @@
             <small>Unofficial educational landing page.</small>
         </div>
     </footer>
+    
+<!-- Back to top -->
+<button type="button"
+    id="backToTop"
+    aria-label="Back to top"
+    hidden>
+    &uarr;
+</button>
 
     <!-- Bootstrap JavaScript -->
     <script src="bootstrap/js/bootstrap.bundle.min.js"></script>

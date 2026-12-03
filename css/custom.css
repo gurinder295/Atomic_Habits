@@ -753,3 +753,190 @@ footer p {
         font-size: 1.3rem;
     }
 }
+
+/* Interactive habit tools
+-------------------------------------------------- */
+
+#habitTools {
+    background-color: var(--white);
+}
+
+#habitTools header {
+    background: transparent;
+    border: none;
+}
+
+#habitTools h2 {
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    margin-bottom: 20px;
+}
+
+.tool-card {
+    background-color: var(--cream);
+    padding: 35px;
+    border: 1px solid #ded6c5;
+    border-radius: 6px;
+    transition: box-shadow 0.3s ease;
+}
+
+.tool-card:hover {
+    box-shadow: 0 15px 30px #00000010;
+}
+
+.tool-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.tool-card .form-label {
+    font-weight: 600;
+}
+
+/* Improvement calculator
+-------------------------------------------------- */
+
+.improvement-result {
+    text-align: center;
+    padding: 25px;
+    margin: 25px 0;
+    background-color: var(--dark);
+    color: var(--white);
+    border-radius: 4px;
+}
+
+#improvementValue {
+    display: block;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    color: var(--gold);
+}
+
+.improvement-result p {
+    margin: 0;
+}
+
+#dayValue {
+    color: var(--bronze);
+}
+
+/* Custom range slider */
+
+.form-range::-webkit-slider-thumb {
+    background-color: var(--bronze);
+}
+
+.form-range::-moz-range-thumb {
+    background-color: var(--bronze);
+}
+
+.form-range:focus::-webkit-slider-thumb {
+    box-shadow: 0 0 0 4px #b49a6140;
+}
+
+/* Bootstrap progress bars */
+
+#habitTools .progress {
+    height: 10px;
+    background-color: #ded6c5;
+}
+
+#habitTools .progress-bar {
+    background-color: var(--bronze);
+    transition: width 0.3s ease;
+}
+
+/* Seven-day habit tracker
+-------------------------------------------------- */
+
+.habit-week {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 8px;
+    margin: 30px 0;
+}
+
+.habit-week button {
+    aspect-ratio: 1 / 1;
+    background-color: var(--white);
+    color: var(--dark);
+    border: 1px solid #d8ceba;
+    border-radius: 50%;
+    font-weight: 600;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.habit-week button:hover {
+    transform: translateY(-3px);
+    border-color: var(--bronze);
+}
+
+.habit-week button[aria-pressed="true"] {
+    background-color: var(--dark);
+    color: var(--white);
+    border-color: var(--dark);
+}
+
+#habitStatus {
+    color: var(--bronze);
+    font-weight: 600;
+}
+
+#habitName:focus {
+    border-color: var(--bronze);
+    box-shadow: 0 0 0 3px #b49a6130;
+}
+
+/* Back-to-top button
+-------------------------------------------------- */
+
+#backToTop {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 48px;
+    height: 48px;
+    background-color: var(--dark);
+    color: var(--white);
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    font-size: 1.5rem;
+    z-index: 1020;
+    box-shadow: 0 5px 15px #00000025;
+    transition: background-color 0.3s ease;
+}
+
+#backToTop:hover {
+    background-color: var(--bronze);
+}
+
+/* Keyboard accessibility */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--bronze);
+    outline-offset: 4px;
+}
+
+/* Responsive habit tools
+-------------------------------------------------- */
+
+@media (max-width: 767px) {
+
+    .tool-card {
+        padding: 22px;
+    }
+
+    .habit-week {
+        gap: 5px;
+    }
+
+    .habit-week button {
+        font-size: 0.85rem;
+    }
+
+    #backToTop {
+        right: 15px;
+        bottom: 15px;
+    }
+}
