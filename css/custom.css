@@ -1,8 +1,6 @@
 
-/* ATOMIC HABITS
--------------------------------------------------- */
-/* Custom Web Fonts
--------------------------------------------------- */
+/* ATOMIC HABITS */
+/* Custom Web Fonts */
 
 @font-face {
     font-family: "Inter";
@@ -697,8 +695,7 @@ footer p {
     font-weight: 600;
 }
 
-/* Modal and toast
--------------------------------------------------- */
+/* Modal and toast */
 
 #orderModal .modal-content {
     background-color: var(--cream);
@@ -732,8 +729,7 @@ footer p {
     filter: invert(1);
 }
 
-/* Responsive purchase section
--------------------------------------------------- */
+/* Responsive purchase section */
 
 @media (max-width: 767px) {
 
@@ -754,8 +750,7 @@ footer p {
     }
 }
 
-/* Interactive habit tools
--------------------------------------------------- */
+/* Interactive habit tools */
 
 #habitTools {
     background-color: var(--white);
@@ -792,8 +787,7 @@ footer p {
     font-weight: 600;
 }
 
-/* Improvement calculator
--------------------------------------------------- */
+/* Improvement calculator */
 
 .improvement-result {
     text-align: center;
@@ -845,8 +839,7 @@ footer p {
     transition: width 0.3s ease;
 }
 
-/* Seven-day habit tracker
--------------------------------------------------- */
+/* Seven-day habit tracker */
 
 .habit-week {
     display: grid;
@@ -887,8 +880,7 @@ footer p {
     box-shadow: 0 0 0 3px #b49a6130;
 }
 
-/* Back-to-top button
--------------------------------------------------- */
+/* Back-to-top button */
 
 #backToTop {
     position: fixed;
@@ -918,8 +910,7 @@ a:focus-visible {
     outline-offset: 4px;
 }
 
-/* Responsive habit tools
--------------------------------------------------- */
+/* Responsive habit tools */
 
 @media (max-width: 767px) {
 
@@ -938,5 +929,108 @@ a:focus-visible {
     #backToTop {
         right: 15px;
         bottom: 15px;
+    }
+}
+
+/* Website footer */
+
+footer {
+    background-color: #171717;
+    color: #d5d0c5;
+    padding: 60px 0 30px;
+}
+
+.footer-brand {
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 2rem;
+    letter-spacing: 4px;
+    color: var(--white);
+    font-weight: 600;
+}
+
+.footer-brand span {
+    color: var(--gold);
+}
+
+footer h3 {
+    color: var(--gold);
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+footer li {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #d5d0c5;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: var(--gold);
+}
+
+footer hr {
+    border-color: var(--gold);
+    margin: 30px 0;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+footer small {
+    color: #b5b0a6;
+    font-size: 0.75rem;
+}
+
+/* Final visual refinements */
+
+::selection {
+    background-color: var(--gold);
+    color: var(--dark);
+}
+
+img {
+    max-width: 100%;
+}
+
+section {
+    scroll-margin-top: 25px;
+}
+
+/* Responsive footer */
+
+@media (max-width: 767px) {
+
+    footer {
+        padding: 40px 0 25px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
     }
 }

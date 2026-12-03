@@ -1,12 +1,9 @@
 /* Atomic Habits - Custom JavaScript
 -------------------------------------------------- */
-/* Atomic Habits - Custom JavaScript
--------------------------------------------------- */
 
 "use strict";
 
-/* Carousel playback control
--------------------------------------------------- */
+/* Carousel playback control */
 
 const carouselElement = document.querySelector("#habitCarousel");
 const carouselToggle = document.querySelector("#carouselToggle");
@@ -40,8 +37,7 @@ carouselToggle.addEventListener("click", function () {
 
 });
 
-/* Purchase form and price calculation
--------------------------------------------------- */
+/* Purchase form and price calculation */
 
 const purchaseForm = document.querySelector("#purchaseForm");
 const bookFormat = document.querySelector("#bookFormat");
@@ -139,8 +135,7 @@ document.querySelector("#confirmOrder")
 
 calculateTotal();
 
-/* 1% improvement calculator
--------------------------------------------------- */
+/* 1% improvement calculator */
 
 const habitDays = document.querySelector("#habitDays");
 const dayValue = document.querySelector("#dayValue");
@@ -172,8 +167,7 @@ habitDays.addEventListener("input", updateImprovement);
 updateImprovement();
 
 
-/* Seven-day habit tracker
--------------------------------------------------- */
+/* Seven-day habit tracker */
 
 const habitName = document.querySelector("#habitName");
 const habitButtons = document.querySelectorAll(".habit-week button");
@@ -323,8 +317,7 @@ document.querySelector("#resetHabit")
 updateTracker();
 
 
-/* Back-to-top navigation
--------------------------------------------------- */
+/* Back-to-top navigation */
 
 const backToTop = document.querySelector("#backToTop");
 
